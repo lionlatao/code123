@@ -3,11 +3,7 @@
   "rewrites": [
     {
       "source": "/caythong",
-      "destination": "https://loi-chuc-noel-2026-lion.springyclove16.chatgpt.site/caythong"
-    },
-    {
-      "source": "/caythong/:path*",
-      "destination": "https://loi-chuc-noel-2026-lion.springyclove16.chatgpt.site/caythong/:path*"
+      "destination": "/caythong/index.html"
     }
   ]
 }
